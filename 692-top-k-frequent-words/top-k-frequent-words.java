@@ -24,10 +24,8 @@ class Solution {
         }
 
         List<String> topKWords = new ArrayList<>();
-        
-        while (!pq.isEmpty()) {
-            topKWords.addFirst(pq.poll());
-        }
+        while (!pq.isEmpty()) topKWords.add(pq.poll());
+        Collections.reverse(topKWords);
         return topKWords;
      }
 }
